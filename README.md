@@ -206,7 +206,7 @@ reloads cannot duplicate listeners.
 | **Both devices receive live video and audio** | ✗ not possible² | ✅ |
 | Camera switch / mic mute / camera off | ✅ UI+native toggles | ✅ |
 | Either device ends call | ✅ (timeout path verified both sides) | ✅ |
-| Network drops / reconnects (client Wi-Fi off/on) | ✅ reconnect + resume | ☐ |
+| Network drops / reconnects (client Wi-Fi off/on) | ✅ reconnect + resume | ✅ |
 | Network drop **during** call (ICE restart path) | ✗ | ☐ |
 | App background → foreground in call | ✅ | ☐ |
 | Permission denied → granted again | ✅ denial UI | ☐ |
@@ -251,7 +251,7 @@ Nothing here is a hosted service; no network access outside the LAN occurs.
   which is the supported path; behaviour on every OEM's battery optimiser (aggressive task killers) is not guaranteed.
 * The release APK is signed with the **debug keystore** (test distribution only). R8/ProGuard is off.
 * iOS is out of scope (the template's `ios/` folder is untouched and unused).
-* Scenarios marked ☐ in §5 (NSD discovery on a real network, network drop/reconnect during a call, background/foreground,
+* Scenarios marked ☐ in §5 (NSD discovery on a real network, network drop during an active call, background/foreground,
   permission denial/re-grant, resource release) are implemented and were exercised on emulators where possible, but have
   not yet been demonstrated on two physical devices.
 
