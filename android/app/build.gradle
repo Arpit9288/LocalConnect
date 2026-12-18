@@ -111,6 +111,11 @@ dependencies {
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
 
+    // Native WebRTC (libwebrtc) - audio/video, camera capturers, codecs
+    implementation("io.github.webrtc-sdk:android:150.7871.10")
+    // Local signaling: WebSocket server (Host) and client, runs inside the app
+    implementation("org.java-websocket:Java-WebSocket:1.6.0")
+
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")
     } else {
